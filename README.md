@@ -39,7 +39,7 @@ O script `atividade.sql` inclui:
 
 ---
 
-## Tecnologias utilizadas
+## 🧠 Tecnologias utilizadas
 
 - **MySQL 8.0+**
 - SQL padrão ANSI
