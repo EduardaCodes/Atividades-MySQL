@@ -1,6 +1,6 @@
 # Atividade – Laboratório de Banco de Dados
 
-Este repositório contém os scripts SQL desenvolvidos para a **atividade prática** da disciplina **Laboratório de Banco de Dados**, utilizando o banco **SalaDeAula** no MySQL.
+Este repositório contém os scripts SQL desenvolvidos para a **atividade prática** da disciplina **Laboratório de Banco de Dados**, do curso de Ciência da Computação da Universidade Católica de Brasília (UCB). Utilizando o banco **SalaDeAula** no MySQL.
 
 ---
 
